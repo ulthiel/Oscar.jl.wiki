@@ -1,5 +1,3 @@
-# Personal notes on the OSCAR workflow
-
 ## Adding features
 
 Switch to master branch and update
