@@ -1,3 +1,13 @@
+## Updating OSCAR
+
+On whatever local branch you are working do
+
+```bash
+git pull origin master
+```
+
+Maybe you need to set ```git config pull.rebase false``` if you get errors. Then in Julia do ```]up```. 
+
 ## Adding features
 
 Switch to master branch and update
