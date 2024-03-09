@@ -1,4 +1,4 @@
-These are some personal notes on working with OSCAR
+These are some personal notes on working with [OSCAR](https://www.oscar-system.org/).
 
 
 ## Misc
