@@ -1,1 +1,12 @@
-Welcome to the Oscar.jl wiki!
+These are some personal notes on working with OSCAR
+
+
+## Misc
+
+### Shell alias for OSCAR
+
+You can define a shell alias for OSCAR (to put in your BASH profile for example) as follows: 
+
+```
+alias oscar="julia -e 'using Oscar;' -i"
+```
