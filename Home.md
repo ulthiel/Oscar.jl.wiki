@@ -1,4 +1,4 @@
-These are some personal notes on working with [OSCAR](https://www.oscar-system.org/).
+These are some personal notes on the development workflow of [OSCAR](https://www.oscar-system.org/). See also the official [documentation](https://docs.oscar-system.org/stable/DeveloperDocumentation/new_developers/).
 
 ## Setting up development environment
 
