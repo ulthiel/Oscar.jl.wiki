@@ -1,6 +1,31 @@
 These are some personal notes on working with [OSCAR](https://www.oscar-system.org/).
 
-## Development
+## Setting up development environment
+
+```
+git clone https://github.com/oscar-system/Oscar.jl
+```
+
+Then change directory to Oscar.jl, start julia and type
+```julia
+julia> ]
+(@v1.9) pkg> dev .
+```
+
+Then you can start using OSCAR. Updating the code proceeds in two steps. 
+
+```
+git pull
+```
+
+and then
+
+```
+julia> ]
+(@v1.9) pkg> up
+```
+
+
 
 ### Building documentation
 
