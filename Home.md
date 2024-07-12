@@ -27,7 +27,7 @@ julia> ]
 
 
 
-### Building documentation
+## Building documentation
 
 Build the OSCAR documentation with
 ```julia
@@ -46,9 +46,8 @@ Sync a local copy of the documentation via
 $ rsync -a SERVER:/home/thiel/Oscar.jl/docs/build/ /Users/thiel/Tmp/Oscar-Doc
 ```
 
-## Misc
 
-### Shell alias for OSCAR
+## Shell alias for OSCAR
 
 You can define a shell alias for OSCAR (to put in your BASH profile for example) as follows: 
 
