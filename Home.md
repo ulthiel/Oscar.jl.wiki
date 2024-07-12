@@ -20,14 +20,14 @@ git pull
 
 and then
 
-```
+```julia
 julia> ]
 (@v1.9) pkg> up
 ```
 
 ## Testing experimental module
 
-```
+```julia
 julia> Oscar.test_experimental_module("ComplexReflectionGroups")
 ```
 
