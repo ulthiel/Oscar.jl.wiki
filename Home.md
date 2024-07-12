@@ -25,6 +25,11 @@ julia> ]
 (@v1.9) pkg> up
 ```
 
+## Testing experimental module
+
+```
+julia> Oscar.test_experimental_module("ComplexReflectionGroups")
+```
 
 
 ## Building documentation
